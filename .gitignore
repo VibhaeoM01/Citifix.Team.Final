@@ -8,11 +8,13 @@ ML FLASK/split_data
 ML FLASK/dataset1
 ML FLASK/garbage
 ML FLASK/manhole
-ML FLASK/models
 
 # Ignore environment files
 .env
 backend/.env
+.venv
+venv
+
 
 # Other common files to ignore
 node_modules/
